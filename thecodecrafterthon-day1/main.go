@@ -1,5 +1,4 @@
 package main
-
 import (
 	"fmt"
 	"strconv"
@@ -11,10 +10,12 @@ func main() {
 		fmt.Print("Enter input1 : ")
 		fmt.Scanln(&input1)
 		num1, err := strconv.ParseFloat(input1, 64)
+		
 		if err != nil {
 			fmt.Println("Enter numbers only")
 			continue
 		}
+		
 		var operator string
 		fmt.Print("select operator (+,-,*,/, exit, help): ")
 		fmt.Scanln(&operator)
@@ -23,6 +24,7 @@ func main() {
 			fmt.Println("exiting..")
 			break
 		}
+		
 		if operator == "help" {
 			fmt.Println("add <a> <b> → addition")
 			fmt.Println("sub <a> <b> → subtraction")
@@ -34,11 +36,12 @@ func main() {
 			fmt.Println("Invalid operation")
 			continue
 		}
-
+		
 		var input2 string
 		fmt.Print("Enter input2 : ")
 		fmt.Scanln(&input2)
 		num2, err := strconv.ParseFloat(input2, 64)
+		
 		if err != nil {
 			fmt.Println("Enter numbers only")
 		}
