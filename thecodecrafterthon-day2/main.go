@@ -36,10 +36,12 @@ func main() {
 			fmt.Println("exiting..")
 			return
 		}
+		
 		if operator != "hex" && operator != "bin" && operator != "dec" && operator != "exit" {
 			fmt.Println("invalid")
 			continue
 		}
+		
 		if operator == "hex" {
 			i, err := hexToBinary(input)
 			if err != nil {
@@ -48,6 +50,7 @@ func main() {
 			fmt.Println("Decimal: ", i)
 			}
 		}
+		
 		if operator == "bin" {
 			i, err := binToDecimal(input)
 			if err != nil {
@@ -56,6 +59,7 @@ func main() {
 				fmt.Println("Decimal: ", i)
 			}
 		}
+		
 		if operator == "dec" {
 			i, err := strconv.ParseInt(input, 10, 64)
 			if err != nil {
