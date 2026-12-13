@@ -38,4 +38,3 @@ In this case the compiler decides the type of the variable based on the value.
 1. var can be used inside and outside of functions **While** := can only be used inside functions.  
 
 2. In var, variable declaration and value assignment can be done seperatly **While** in := variable declaration and value assignment must be done in the same line.
-
